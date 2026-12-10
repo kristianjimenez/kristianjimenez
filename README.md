@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hola, soy Kristian Jiménez
 
-<!--
-**kristianjimenez/kristianjimenez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador Web Full Stack basado en Caracas, Venezuela. Recién graduado como T.S.U. en Informática (Tesis aprobada con 100/100) y comenzando Ingeniería en Informática.
 
-Here are some ideas to get you started:
+Construyo aplicaciones web, portales empresariales y sistemas con base de datos listos para producción.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Stack Tecnológico
+
+- **Frontend:** Next.js, React, TypeScript, JavaScript, Tailwind CSS, HTML5, CSS3
+- **Backend y Bases de Datos:** PHP, Laravel, Node.js, Python, Supabase, PostgreSQL, MySQL
+- **Herramientas:** Git, GitHub, Vercel, Scrum
+
+## Proyectos en Producción
+
+- **Portafolio Web:** [kristian-portfolio-three.vercel.app](https://kristian-portfolio-three.vercel.app/)
+- **DOMESA Web (Experiencia):** [domesaweb.vercel.app](https://domesaweb.vercel.app/) — Rediseño web corporativo y flujo de seguimiento de encomiendas.
+- **Arma tu PC (Twenty Seven Tech):** [arma-tu-pc-twenty-seven-tech.vercel.app](https://arma-tu-pc-twenty-seven-tech.vercel.app/) — Configurador web interactivo en Next.js y TypeScript.
+- **VeneFlow:** [veneflow.vercel.app](https://veneflow.vercel.app/) — Catálogo y gestión de pedidos multi-tenant con Supabase.
+
+## Contacto
+
+- **LinkedIn:** [linkedin.com/in/kristianjc](https://www.linkedin.com/in/kristianjc/)
+- **Email:** kristianworkings@gmail.com
